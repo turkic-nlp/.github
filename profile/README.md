@@ -15,7 +15,6 @@
   <a href="https://github.com/turkic-nlp/turkicnlp/blob/main/LICENSE"><img src="https://img.shields.io/badge/License-Apache%202.0-blue.svg" alt="License: Apache 2.0"></a>
   <img src="https://img.shields.io/badge/languages-24_Turkic-green.svg" alt="24 Turkic languages">
   <img src="https://img.shields.io/badge/scripts-Latin_%7C_Cyrillic_%7C_Arabic_%7C_Runic-purple.svg" alt="Latin, Cyrillic, Arabic and Runic scripts">
-  <a href="https://discord.gg/CeVTbGpmMQ"><img src="https://img.shields.io/badge/Discord-join_us-5865F2.svg?logo=discord&logoColor=white" alt="Discord"></a>
 </p>
 
 <p align="center">
